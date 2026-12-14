@@ -1,0 +1,7 @@
+Regime,Value
+Contraction 0.70x,-0.516 ± 0.006 / 0.000 ± 0.000
+Matched clipping (1.08x + 4.02 deg),"clip=14.8%, H_fix=-0.232 ± 0.012, H_dm=0.052 ± 0.009"
+Kurtosis/RoM +33% shape,H_minmax=-0.686 ± 0.216
+"SNR contraction (0.7021x, 0.12/0.15 deg)",0.475 -> 0.670 -> 0.818
+KL-kNN AR(1) rho=0.92 vs 0.90,2.109 ± 0.043 / 2.095 ± 0.040
+Divergence sinusoid / Lorenz x(t),0.1640 / 1.8459 s^-1
